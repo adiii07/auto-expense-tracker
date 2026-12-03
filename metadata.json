@@ -1,0 +1,6 @@
+{
+  "name": "Expense Tracker",
+  "description": "Auto SMS Expense Tracker with smart UPI, card & subscription categorisation",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
