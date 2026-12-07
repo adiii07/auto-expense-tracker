@@ -5,7 +5,7 @@ An offline-first Android expense tracker built with **Kotlin and Jetpack Compose
 ## Screenshots
 
 ### Dashboard
-![Expense Tracker Dashboard](screenshots/dashboard.png)
+![Expense Tracker Dashboard](screenshots/dashboard.jpg)
 
 ### Categories & Budget Management
 ![Categories and Budget Management](screenshots/categories.jpg)
